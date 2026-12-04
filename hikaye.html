@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA VI — Hikaye &amp; Oynanış Mekanikleri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-gta-vi.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+        <span class="logo-text">GTA LEONIDA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="karakterler.html">Karakterler</a></li>
+        <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+        <li><a href="araclar.html">Araçlar</a></li>
+        <li><a href="hikaye.html" class="active">Hikaye &amp; Mekanikler</a></li>
+        <li><a href="medya.html">Medya &amp; SSS</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-pill" id="themeSwitcher" type="button">
+          <span class="theme-dot"></span>
+          <span class="theme-name">Vice Sunset</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <img src="assets/img/story-action.jpg" alt="" class="page-banner-bg" />
+    <div class="container">
+      <span class="eyebrow">Senaryo &amp; Sistemler</span>
+      <h1><span class="cyan-text">Hikaye</span> &amp; Yeni Oynanış Mekanikleri</h1>
+      <p>
+        “Amerika’nın en güneşli yerinin en karanlık yüzü”: Basit bir işin ters gitmesiyle
+        Leonida eyaletinin tamamına yayılan bir komplonun içine çekilen ikilinin hayatta kalma mücadelesi.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="visual-showcase">
+        <img src="assets/img/story-action.jpg" alt="Leonida sahil otoyolunda yüksek hızlı polis takibi" />
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 3rem;">
+        <article class="card card-pink">
+          <span class="tag tag-pink">Ana Kurgu</span>
+          <h2 style="margin: 0.75rem 0 0.6rem;">Bonnie &amp; Clyde Dinamiği</h2>
+          <p style="color: var(--text-soft);">
+            Jason ve Lucia, yeni bir gelecek kurmak için kolay bir vurgun planlar. Ancak işin kontrolden
+            çıkmasıyla ikili, kendilerini tüm Leonida’yı saran bir suç komplosu ve kolluk kuvvetlerinin
+            kıskacında bulur. Hayatta kalmak için her zamankinden daha fazla birbirlerine güvenmek zorundadırlar.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Dinamik Dünya</span>
+          <h2 style="margin: 0.75rem 0 0.6rem;">Yaşayan Sosyal Ekosistem</h2>
+          <p style="color: var(--text-soft);">
+            Port Gellhorn’un terk edilmiş motellerinden Ambrosia’nın şeker rafinerisi çevresindeki motosiklet
+            çetelerine kadar her bölge kendi ekonomisine, radyo frekanslarına ve suç örgütlerine sahip.
+          </p>
+        </article>
+      </div>
+
+      <!-- İnteraktif Mekanik Sekmeleri -->
+      <div class="section-header">
+        <div>
+          <h2>Derinleştirilmiş <span class="gradient-text">Oynanış Sistemleri</span></h2>
+          <p class="section-subtitle">Aşağıdaki başlıklara tıklayarak GTA VI’daki temel yenilikleri incele.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-mechanic-tab="vehicles">Araç Güvenliği &amp; Garaj</button>
+        <button type="button" class="filter-btn" data-mechanic-tab="weapons">Silah Taşıma &amp; Dükkanlar</button>
+        <button type="button" class="filter-btn" data-mechanic-tab="rpg">Fiziksel Gelişim &amp; Aktiviteler</button>
+        <button type="button" class="filter-btn" data-mechanic-tab="police">Polis Yapay Zekası</button>
+      </div>
+
+      <div class="card" data-mechanic-panel="vehicles" style="display: block;">
+        <span class="tag tag-gold">Gerçekçi Araç Yönetimi</span>
+        <h3 style="margin: 0.75rem 0 0.5rem;">Kayıt, Yakıt, Kondisyon ve Pay 'n' Spray</h3>
+        <p style="color: var(--text-soft);">
+          Oyuncular başlangıçta sınırlı sayıda (örneğin 3 adet) kişisel araç depolama alanına sahiptir.
+          Özel mobil teslimat uygulaması üzerinden kişisel aracını bulunduğun noktaya çağırabilir,
+          benzin istasyonlarında yakıt doldurabilir ve Pay 'n' Spray noktalarında hasarlı motorları onarabilirsin.
+        </p>
+      </div>
+
+      <div class="card" data-mechanic-panel="weapons" style="display: none;">
+        <span class="tag tag-pink">Taktiksel Envanter</span>
+        <h3 style="margin: 0.75rem 0 0.5rem;">Barrage Gun Supply &amp; Jackson Firearms</h3>
+        <p style="color: var(--text-soft);">
+          Önceki oyunlardaki sınırsız görünmez cephane yerine daha gerçekçi bir silah taşıma sistemi
+          sunuluyor. Vice City ve çevre kasabalardaki silah tedarikçilerinden taktiksel ekipmanlar,
+          susturucular ve mühimmat temin edebilir, ağır silahları araç bagajında saklayabilirsin.
+        </p>
+      </div>
+
+      <div class="card" data-mechanic-panel="rpg" style="display: none;">
+        <span class="tag tag-mint">San Andreas Ruhunun Dönüşü</span>
+        <h3 style="margin: 0.75rem 0 0.5rem;">Plaj Antrenmanları &amp; Doğa Sporları</h3>
+        <p style="color: var(--text-soft);">
+          Vice Beach sahilinde ağırlık kaldırma, Mount Kalaga’da kano ve dağ bisikleti sürme gibi
+          aktiviteler geri dönüyor. Karakterlerin fiziksel kondisyonu ve dayanıklılığı bu aktivitelere
+          göre şekilleniyor.
+        </p>
+      </div>
+
+      <div class="card" data-mechanic-panel="police" style="display: none;">
+        <span class="tag">Gelişmiş Kolluk Tepkisi</span>
+        <h3 style="margin: 0.75rem 0 0.5rem;">Araç Takibi, Alarmlar &amp; Anahtar Kopyalama</h3>
+        <p style="color: var(--text-soft);">
+          Lüks araçları çalmak artık alarm sistemlerini devre dışı bırakmayı ve anahtar kopyalamayı
+          gerektiriyor. Polis birimleri kullandığın aracın modelini ve plakasını takip ederek yol
+          barikatlarını buna göre kuruyor.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+            <span class="logo-text">GTA LEONIDA</span>
+          </a>
+          <p style="color: var(--text-muted); margin-top: 0.9rem; max-width: 380px; font-size: 0.92rem;">
+            Her ayrıntısı gerçekçilik ve aksiyon dengesiyle yeniden kurgulanan yeni nesil açık dünya deneyimi.
+          </p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="karakterler.html">Karakterler</a></li>
+            <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Keşfet</h4>
+          <ul class="footer-links">
+            <li><a href="araclar.html">Araçlar &amp; Garaj</a></li>
+            <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+            <li><a href="medya.html">Medya &amp; SSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>GTA VI Leonida Rehberi • Sayfa 5 / 6</span>
+        <span>Sonraki Durak: <a href="medya.html" style="color: var(--accent-2); font-weight: 700;">Medya &amp; SSS →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

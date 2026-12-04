@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA VI — Harita &amp; Bölgeler | Leonida Eyaleti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-gta-vi.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+        <span class="logo-text">GTA LEONIDA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="karakterler.html">Karakterler</a></li>
+        <li><a href="harita.html" class="active">Harita &amp; Bölgeler</a></li>
+        <li><a href="araclar.html">Araçlar</a></li>
+        <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+        <li><a href="medya.html">Medya &amp; SSS</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-pill" id="themeSwitcher" type="button">
+          <span class="theme-dot"></span>
+          <span class="theme-name">Vice Sunset</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <img src="assets/img/leonida-world.jpg" alt="" class="page-banner-bg" />
+    <div class="container">
+      <span class="eyebrow">Açık Dünya Rehberi</span>
+      <h1><span class="cyan-text">Leonida Eyaleti</span> — 6 Dev Bölge</h1>
+      <p>
+        Florida’dan esinlenen Leonida eyaleti, GTA V haritasının yaklaşık iki katı büyüklüğünde.
+        Haritadaki neon noktalara veya aşağıdaki butonlara tıklayarak her bölgeyi keşfet.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-region="vicecity">Vice City</button>
+        <button type="button" class="filter-btn" data-region="keys">Leonida Keys</button>
+        <button type="button" class="filter-btn" data-region="grassrivers">Grassrivers</button>
+        <button type="button" class="filter-btn" data-region="gellhorn">Port Gellhorn</button>
+        <button type="button" class="filter-btn" data-region="ambrosia">Ambrosia</button>
+        <button type="button" class="filter-btn" data-region="kalaga">Mount Kalaga</button>
+      </div>
+
+      <div class="map-layout">
+        <!-- Stilize İnteraktif Neon SVG Haritası -->
+        <div class="neon-map-box">
+          <svg viewBox="0 0 640 500" class="leonida-svg" role="img" aria-label="Leonida Eyaleti İnteraktif Bölge Haritası">
+            <defs>
+              <linearGradient id="landGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#29125e" />
+                <stop offset="55%" stop-color="#190b3d" />
+                <stop offset="100%" stop-color="#121e42" />
+              </linearGradient>
+              <linearGradient id="coastGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#ff1e8a" />
+                <stop offset="100%" stop-color="#00f0ff" />
+              </linearGradient>
+            </defs>
+
+            <!-- Okyanus Izgarası -->
+            <rect width="640" height="500" rx="18" fill="#08061a" />
+            <g stroke="rgba(0,240,255,0.08)" stroke-width="1">
+              <line x1="0" y1="100" x2="640" y2="100" />
+              <line x1="0" y1="200" x2="640" y2="200" />
+              <line x1="0" y1="300" x2="640" y2="300" />
+              <line x1="0" y1="400" x2="640" y2="400" />
+              <line x1="160" y1="0" x2="160" y2="500" />
+              <line x1="320" y1="0" x2="320" y2="500" />
+              <line x1="480" y1="0" x2="480" y2="500" />
+            </g>
+
+            <!-- Stilize Leonida Yarımadası -->
+            <path d="M120,40 L430,45 L495,120 L520,235 L490,340 L435,385 L370,382 L310,335 L250,350 L185,305 L165,215 L110,145 Z"
+                  fill="url(#landGrad)" stroke="url(#coastGlow)" stroke-width="3.5" />
+
+            <!-- Leonida Keys Ada Zinciri -->
+            <path d="M415,392 Q365,435 280,462" fill="none" stroke="#00f0ff" stroke-width="4" stroke-dasharray="8 6" />
+            <circle cx="388" cy="415" r="7" fill="#00f0ff" />
+            <circle cx="342" cy="442" r="8" fill="#00f0ff" />
+            <circle cx="290" cy="458" r="9" fill="#ff1e8a" />
+
+            <!-- Otoyol Bağlantıları -->
+            <path d="M295,90 L330,195 L468,300" fill="none" stroke="rgba(255,214,0,0.45)" stroke-width="2.5" stroke-dasharray="5 5" />
+            <path d="M210,245 L345,270 L468,300" fill="none" stroke="rgba(255,30,138,0.45)" stroke-width="2.5" stroke-dasharray="5 5" />
+
+            <!-- Tıklanabilir Bölge Noktaları -->
+            <g class="map-node" data-region="kalaga">
+              <circle class="pulse" cx="295" cy="90" r="10" fill="#00ff9d" />
+              <circle cx="295" cy="90" r="10" fill="#00ff9d" stroke="#090418" stroke-width="2.5" />
+              <text x="312" y="95" fill="#ffffff" font-size="14" font-weight="800">Mount Kalaga</text>
+            </g>
+
+            <g class="map-node" data-region="ambrosia">
+              <circle class="pulse" cx="330" cy="190" r="10" fill="#ffd600" />
+              <circle cx="330" cy="190" r="10" fill="#ffd600" stroke="#090418" stroke-width="2.5" />
+              <text x="347" y="195" fill="#ffffff" font-size="14" font-weight="800">Ambrosia</text>
+            </g>
+
+            <g class="map-node" data-region="gellhorn">
+              <circle class="pulse" cx="205" cy="242" r="10" fill="#ff6b00" />
+              <circle cx="205" cy="242" r="10" fill="#ff6b00" stroke="#090418" stroke-width="2.5" />
+              <text x="88" y="247" fill="#ffffff" font-size="14" font-weight="800">Port Gellhorn</text>
+            </g>
+
+            <g class="map-node" data-region="grassrivers">
+              <circle class="pulse" cx="348" cy="288" r="10" fill="#00ff9d" />
+              <circle cx="348" cy="288" r="10" fill="#00ff9d" stroke="#090418" stroke-width="2.5" />
+              <text x="260" y="315" fill="#ffffff" font-size="14" font-weight="800">Grassrivers</text>
+            </g>
+
+            <g class="map-node" data-region="vicecity">
+              <circle class="pulse" cx="472" cy="298" r="12" fill="#ff1e8a" />
+              <circle cx="472" cy="298" r="12" fill="#ff1e8a" stroke="#ffffff" stroke-width="2.5" />
+              <text x="492" y="303" fill="#ff77b7" font-size="15" font-weight="900">Vice City</text>
+            </g>
+
+            <g class="map-node" data-region="keys">
+              <circle class="pulse" cx="342" cy="442" r="10" fill="#00f0ff" />
+              <circle cx="342" cy="442" r="10" fill="#00f0ff" stroke="#090418" stroke-width="2.5" />
+              <text x="362" y="447" fill="#00f0ff" font-size="14" font-weight="800">Leonida Keys</text>
+            </g>
+          </svg>
+          <p style="margin-top: 0.75rem; font-size: 0.85rem; color: var(--text-muted); text-align: center;">
+            İpucu: Harita üzerindeki parlak noktalara tıklayarak bölge detaylarını değiştirebilirsin.
+          </p>
+        </div>
+
+        <!-- Sağ Bölge Bilgi Paneli -->
+        <aside class="region-details-panel">
+          <span class="tag tag-pink" id="regionTag">Neon Metropol</span>
+          <h2 id="regionTitle" style="font-size: 2rem; margin: 0.75rem 0 0.6rem;">Vice City</h2>
+          <p id="regionDesc" style="color: var(--text-soft);"></p>
+
+          <div class="region-meta-grid">
+            <div class="meta-pill">
+              <span>İklim</span>
+              <strong id="regionClimate">Tropikal</strong>
+            </div>
+            <div class="meta-pill">
+              <span>Tehlike Seviyesi</span>
+              <strong id="regionDanger">Çok Yüksek</strong>
+            </div>
+            <div class="meta-pill">
+              <span>Önerilen Ulaşım</span>
+              <strong id="regionTransport">Süper Sporlar</strong>
+            </div>
+            <div class="meta-pill">
+              <span>Simge Mekanlar</span>
+              <strong id="regionLandmarks">Ocean View Hotel</strong>
+            </div>
+          </div>
+
+          <img src="assets/img/leonida-world.jpg" alt="Leonida Keys ve bataklık manzarası" style="border-radius: 14px; border: 1px solid rgba(255,255,255,0.16);" />
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+            <span class="logo-text">GTA LEONIDA</span>
+          </a>
+          <p style="color: var(--text-muted); margin-top: 0.9rem; max-width: 380px; font-size: 0.92rem;">
+            Leonida'nın her köşesi farklı bir atmosfer, araç fiziği ve tehlike barındırır.
+          </p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="karakterler.html">Karakterler</a></li>
+            <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Keşfet</h4>
+          <ul class="footer-links">
+            <li><a href="araclar.html">Araçlar &amp; Garaj</a></li>
+            <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+            <li><a href="medya.html">Medya &amp; SSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>GTA VI Leonida Rehberi • Sayfa 3 / 6</span>
+        <span>Sonraki Durak: <a href="araclar.html" style="color: var(--accent-2); font-weight: 700;">Araçlar &amp; Garaj →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

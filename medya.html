@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA VI — Medya, Fragmanlar &amp; SSS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-gta-vi.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+        <span class="logo-text">GTA LEONIDA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="karakterler.html">Karakterler</a></li>
+        <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+        <li><a href="araclar.html">Araçlar</a></li>
+        <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+        <li><a href="medya.html" class="active">Medya &amp; SSS</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-pill" id="themeSwitcher" type="button">
+          <span class="theme-dot"></span>
+          <span class="theme-name">Vice Sunset</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <img src="assets/img/vice-nightlife.svg" alt="" class="page-banner-bg" />
+    <div class="container">
+      <span class="eyebrow">Fragmanlar &amp; Topluluk</span>
+      <h1><span class="gradient-text">Medya Galerisi</span> &amp; Sıkça Sorulan Sorular</h1>
+      <p>
+        Standart PS5 üzerinden yakalanan fragman detayları, yüksek çözünürlüklü Vice City görselleri ve
+        platformlara dair en çok merak edilen yanıtlar.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Galeri (Lightbox destekli) -->
+      <div class="section-header">
+        <div>
+          <h2>Leonida <span class="cyan-text">Görsel Galerisi</span></h2>
+          <p class="section-subtitle">Büyük görünüm için görsellerin üzerine tıkla.</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 3.5rem;">
+        <article class="card gallery-card" data-img="assets/img/hero-vice-city.jpg" data-title="Vice City Neon Bulvarı" data-desc="Art Deco oteller, ıslak asfalta yansıyan neon tabelalar ve gün batımı altında Ocean Drive atmosferi.">
+          <img src="assets/img/hero-vice-city.jpg" alt="Vice City Neon Bulvarı" />
+          <div class="gallery-caption">
+            <span class="tag tag-pink">Vice City</span>
+            <h3 style="margin-top: 0.55rem;">Ocean Drive Neonları</h3>
+          </div>
+        </article>
+
+        <article class="card gallery-card" data-img="assets/img/duo-leonida.jpg" data-title="Lucia & Jason Ortaklığı" data-desc="Ters giden bir işin ardından Leonida çapında hayatta kalmaya çalışan ikili.">
+          <img src="assets/img/duo-leonida.jpg" alt="Lucia ve Jason" />
+          <div class="gallery-caption">
+            <span class="tag tag-gold">Ana Kahramanlar</span>
+            <h3 style="margin-top: 0.55rem;">Lucia &amp; Jason</h3>
+          </div>
+        </article>
+
+        <article class="card gallery-card" data-img="assets/img/leonida-world.jpg" data-title="Leonida Keys & Grassrivers" data-desc="Turkuaz ada köprülerinden vahşi bataklık kanallarına uzanan eşsiz coğrafya.">
+          <img src="assets/img/leonida-world.jpg" alt="Leonida Keys ve Grassrivers" />
+          <div class="gallery-caption">
+            <span class="tag">Doğa &amp; Kıyı</span>
+            <h3 style="margin-top: 0.55rem;">Keys &amp; Grassrivers</h3>
+          </div>
+        </article>
+
+        <article class="card gallery-card" data-img="assets/img/vehicles-vice-city.jpg" data-title="Vice City Özel Garaj & Pay 'n' Spray" data-desc="Modifiyeli egzotik süper sporlar ve klasik Amerikan kasları neon ışıkları altında.">
+          <img src="assets/img/vehicles-vice-city.jpg" alt="Vice City Özel Garaj ve Süper Arabalar" />
+          <div class="gallery-caption">
+            <span class="tag tag-gold">Garaj &amp; Modifiye</span>
+            <h3 style="margin-top: 0.55rem;">Pay 'n' Spray Filosu</h3>
+          </div>
+        </article>
+
+        <article class="card gallery-card" data-img="assets/img/story-action.jpg" data-title="Yüksek Hızlı Sahil Takibi" data-desc="Port Gellhorn otoyollarında polis helikopterleri ve devriye araçlarıyla nefes kesen kovalamacalar.">
+          <img src="assets/img/story-action.jpg" alt="Leonida Sahil Otoyolu Kovalamacası" />
+          <div class="gallery-caption">
+            <span class="tag tag-mint">Aksiyon &amp; Takip</span>
+            <h3 style="margin-top: 0.55rem;">Otoyol Kovalamacası</h3>
+          </div>
+        </article>
+
+        <article class="card gallery-card" data-img="assets/img/vice-nightlife.svg" data-title="Vice City Gece Hayatı" data-desc="Art Deco kulüpler, palmiyeler ve neon tabelalarla parlayan gece bulvarı.">
+          <img src="assets/img/vice-nightlife.svg" alt="Vice City Gece Hayatı Bulvarı" />
+          <div class="gallery-caption">
+            <span class="tag tag-pink">Gece Hayatı</span>
+            <h3 style="margin-top: 0.55rem;">Neon Kulüpler</h3>
+          </div>
+        </article>
+      </div>
+
+      <!-- Fragman Analizleri -->
+      <div class="grid-2" style="margin-bottom: 3.5rem;">
+        <div class="card card-pink">
+          <span class="tag tag-pink">Fragman 1</span>
+          <h3 style="margin: 0.7rem 0 0.45rem;">Vice City'ye Dönüş</h3>
+          <p style="color: var(--text-soft);">
+            İlk fragman, Lucia’nın hapishane günlerini, sosyal medya çılgınlığını, Vice Beach’teki kalabalık
+            yaşamı ve “Trust” vurgusuyla kurulan Bonnie &amp; Clyde temasını tanıttı.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag">Fragman 2</span>
+          <h3 style="margin: 0.7rem 0 0.45rem;">PS5 Gerçek Zamanlı Çekim</h3>
+          <p style="color: var(--text-soft);">
+            Rockstar Games, ikinci fragmanın tamamen standart bir PlayStation 5 üzerinden, yarı sinematik
+            yarı canlı oynanış görüntüleriyle kaydedildiğini duyurdu ve Port Gellhorn ile Ambrosia’yı öne çıkardı.
+          </p>
+        </div>
+      </div>
+
+      <!-- SSS Akordiyon -->
+      <div class="section-header">
+        <div>
+          <h2>Sıkça Sorulan <span class="gradient-text">Sorular</span></h2>
+        </div>
+      </div>
+
+      <div style="margin-bottom: 3.5rem;">
+        <div class="accordion-item open">
+          <button type="button" class="accordion-trigger">
+            GTA 6 ne zaman çıktı ve hangi platformlarda var?
+            <span>−</span>
+          </button>
+          <div class="accordion-body">
+            <p>Grand Theft Auto VI, 19 Kasım 2026 tarihinde PlayStation 5 ve Xbox Series X|S konsolları için çıkış yaptı.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger">
+            PC sürümü duyuruldu mu?
+            <span>+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Rockstar Games tarafından PC sürümü için henüz resmi bir çıkış tarihi açıklanmadı; lansman konsollar odağında gerçekleşti.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger">
+            Haritada kaç ana bölge bulunuyor?
+            <span>+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Leonida eyaleti altı ana bölgeden oluşuyor: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia ve Mount Kalaga Ulusal Parkı.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger">
+            Araç sahiplenme sistemi önceki GTA oyunlarından nasıl farklı?
+            <span>+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Çalınan araçları kalıcı garajınıza eklemek için yasal kayıt ücreti ödemeniz gerekiyor; ayrıca yakıt ve motor kondisyonu da takip ediliyor.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIP Kulüp Bülten Formu -->
+      <section class="simulator-box">
+        <span class="tag tag-pink">Topluluk Kulübü</span>
+        <h2 style="margin-top: 0.65rem;">Vice City VIP Listesine Katıl</h2>
+        <p style="color: var(--text-soft);">Yeni Leonida güncellemeleri, harita ipuçları ve özel etkinlik bildirimleri için kaydol.</p>
+        <form id="vipForm" class="form-grid" novalidate>
+          <input type="text" id="vipName" class="form-input" placeholder="Adın veya Oyuncu Nickin" required />
+          <input type="email" id="vipEmail" class="form-input" placeholder="ornek@vicecity.com" required />
+          <button type="submit" class="btn btn-primary">Kayıt Ol</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">×</button>
+      <img id="modalImg" src="" alt="" style="width: 100%; border-radius: 14px; margin-bottom: 1rem;" />
+      <h3 id="modalTitle" style="margin-bottom: 0.35rem;"></h3>
+      <p id="modalDesc" style="color: var(--text-soft);"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+            <span class="logo-text">GTA LEONIDA</span>
+          </a>
+          <p style="color: var(--text-muted); margin-top: 0.9rem; max-width: 380px; font-size: 0.92rem;">
+            6 sayfalık GTA VI rehberimizin son durağı. Başa dönerek Leonida turunu tekrarlayabilirsin.
+          </p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="karakterler.html">Karakterler</a></li>
+            <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Keşfet</h4>
+          <ul class="footer-links">
+            <li><a href="araclar.html">Araçlar &amp; Garaj</a></li>
+            <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+            <li><a href="medya.html">Medya &amp; SSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>GTA VI Leonida Rehberi • Sayfa 6 / 6</span>
+        <span>Başa Dön: <a href="index.html" style="color: var(--accent-2); font-weight: 700;">Ana Sayfa →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

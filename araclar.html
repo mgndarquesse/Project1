@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA VI — Araçlar &amp; Garaj | Leonida Filosu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-gta-vi.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+        <span class="logo-text">GTA LEONIDA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="karakterler.html">Karakterler</a></li>
+        <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+        <li><a href="araclar.html" class="active">Araçlar</a></li>
+        <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+        <li><a href="medya.html">Medya &amp; SSS</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-pill" id="themeSwitcher" type="button">
+          <span class="theme-dot"></span>
+          <span class="theme-name">Vice Sunset</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <img src="assets/img/vehicles-vice-city.jpg" alt="" class="page-banner-bg" />
+    <div class="container">
+      <span class="eyebrow">Kara • Deniz • Hava</span>
+      <h1><span class="gradient-text">Araçlar</span> &amp; Pay 'n' Spray Garajı</h1>
+      <p>
+        Grotti Cheetah Classic’ten bataklık hava botlarına kadar yüzlerce araç; yeni yasal kayıt,
+        yakıt göstergesi ve araç takip sistemleriyle birleşiyor.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="visual-showcase">
+        <img src="assets/img/vehicles-vice-city.jpg" alt="Vice City neon garajında süper arabalar ve klasik muscle car" />
+      </div>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-vehicle-filter="all">Tüm Araçlar</button>
+        <button type="button" class="filter-btn" data-vehicle-filter="super">Süper &amp; Spor</button>
+        <button type="button" class="filter-btn" data-vehicle-filter="muscle">Muscle &amp; Arazi</button>
+        <button type="button" class="filter-btn" data-vehicle-filter="sea">Deniz &amp; Bataklık</button>
+        <button type="button" class="filter-btn" data-vehicle-filter="air">Hava Araçları</button>
+        <input type="search" id="vehicleSearch" class="search-input" placeholder="Araç adı veya özellik ara..." aria-label="Araç ara" />
+      </div>
+
+      <div class="grid-4" id="vehicleGrid"></div>
+
+      <!-- İnteraktif Yakıt & Kayıt Simülatörü -->
+      <section class="simulator-box">
+        <div class="grid-2" style="align-items: center;">
+          <div>
+            <span class="tag tag-gold">Yeni GTA VI Mekaniği</span>
+            <h2 style="margin: 0.7rem 0 0.5rem;">Araç Kayıt &amp; Yakıt Simülatörü</h2>
+            <p style="color: var(--text-soft);">
+              GTA 6’da sokaktan çaldığın bir aracı kalıcı olarak sahiplenmek için değerine göre kayıt ücreti
+              ödemen gerekir. Ayrıca benzin istasyonlarında yaklaşık 10 saniyede yakıt ikmali yapabilirsin.
+            </p>
+            <div id="simResult" style="margin-top: 1.2rem; padding: 1rem; border-radius: 12px; background: rgba(9,4,24,0.65); border: 1px solid rgba(255,255,255,0.14);"></div>
+          </div>
+
+          <div class="card">
+            <label for="simVehicleClass" style="display: block; font-weight: 700; margin-bottom: 0.45rem;">Araç Sınıfı Seç:</label>
+            <select id="simVehicleClass" class="form-input" style="width: 100%; margin-bottom: 1.15rem;">
+              <option value="1450">Klasik Muscle (Örn: Vapid Ganado) — $1.450</option>
+              <option value="4800">Klasik Süper (Örn: Cheetah Classic) — $4.800</option>
+              <option value="9500">Hiper Otomobil (Örn: Truffade Thrax) — $9.500</option>
+              <option value="6200">Deniz Uçağı (Örn: Dodo Seaplane) — $6.200</option>
+            </select>
+
+            <label for="simFuelRange" style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 0.45rem;">
+              <span>Mevcut Yakıt Seviyesi:</span>
+              <span id="simFuelText" style="color: var(--accent-2);">%35</span>
+            </label>
+            <input type="range" id="simFuelRange" min="5" max="95" value="35" style="width: 100%; accent-color: var(--neon-pink);" />
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+            <span class="logo-text">GTA LEONIDA</span>
+          </a>
+          <p style="color: var(--text-muted); margin-top: 0.9rem; max-width: 380px; font-size: 0.92rem;">
+            Pay 'n' Spray geri döndü! Araç kondisyonu, kişisel garaj sınırı ve çağrı uygulaması artık oyunun merkezinde.
+          </p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="karakterler.html">Karakterler</a></li>
+            <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Keşfet</h4>
+          <ul class="footer-links">
+            <li><a href="araclar.html">Araçlar &amp; Garaj</a></li>
+            <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+            <li><a href="medya.html">Medya &amp; SSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>GTA VI Leonida Rehberi • Sayfa 4 / 6</span>
+        <span>Sonraki Durak: <a href="hikaye.html" style="color: var(--accent-2); font-weight: 700;">Hikaye &amp; Mekanikler →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

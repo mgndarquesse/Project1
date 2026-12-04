@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA VI — Leonida &amp; Vice City | Ana Sayfa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-gta-vi.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+        <span class="logo-text">GTA LEONIDA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Ana Sayfa</a></li>
+        <li><a href="karakterler.html">Karakterler</a></li>
+        <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+        <li><a href="araclar.html">Araçlar</a></li>
+        <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+        <li><a href="medya.html">Medya &amp; SSS</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-pill" id="themeSwitcher" type="button" title="Canlı neon temasını değiştir">
+          <span class="theme-dot"></span>
+          <span class="theme-name">Vice Sunset</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="assets/img/hero-vice-city.jpg" alt="Vice City neon gün batımı ve palmiyeler" class="hero-bg" />
+      <div class="container hero-content">
+        <span class="eyebrow">19 Kasım 2026 • PS5 &amp; Xbox Series X|S</span>
+        <h1>
+          <span class="gradient-text">Leonida</span>’ya<br />
+          Hoş Geldin
+        </h1>
+        <p>
+          Rockstar Games imzalı Grand Theft Auto VI, neon ışıklarla parlayan Vice City sokaklarından
+          vahşi Grassrivers bataklıklarına uzanan devasa açık dünyasıyla suç tarihini yeniden yazıyor.
+        </p>
+        <div class="btn-group">
+          <a href="karakterler.html" class="btn btn-primary">Lucia &amp; Jason’ı Tanı</a>
+          <a href="harita.html" class="btn btn-secondary">Leonida Haritasını Keşfet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-bottom: 1.5rem;">
+      <div class="container">
+        <div class="radio-bar">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="eq-bars" id="eqBars">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div>
+              <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-2); font-weight: 800;" id="radioStation">VICE FM 104.8</div>
+              <div style="font-weight: 700; font-size: 1rem;" id="radioTrack">Real Dimez — Neon Nights in Leonida</div>
+            </div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
+            <label for="radioVolume" style="display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; font-weight: 700; color: var(--text-soft);">
+              Ses
+              <input type="range" id="radioVolume" min="0" max="100" value="45" style="width: 84px; accent-color: var(--accent-2); cursor: pointer;" aria-label="Radyo ses seviyesi" />
+            </label>
+            <button type="button" class="btn btn-secondary" id="radioToggle" style="padding: 0.6rem 1.15rem; font-size: 0.86rem;">Radyoyu Aç</button>
+            <button type="button" class="btn btn-primary" id="radioNext" style="padding: 0.6rem 1.15rem; font-size: 0.86rem;">İstasyon Değiştir</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-4">
+          <div class="card card-pink">
+            <div class="stat-value">6 Bölge</div>
+            <div class="stat-label">Vice City, Keys, Grassrivers, Port Gellhorn, Ambrosia &amp; Mount Kalaga</div>
+          </div>
+          <div class="card">
+            <div class="stat-value">2x Ölçek</div>
+            <div class="stat-label">GTA V haritasının yaklaşık iki katı büyüklüğünde yaşayan eyalet</div>
+          </div>
+          <div class="card card-pink">
+            <div class="stat-value">19 Kas 2026</div>
+            <div class="stat-label">PS5 ve Xbox Series X|S resmi çıkış tarihi (Çıkıştan beri <span id="daysSinceLaunch">16 Gün</span>)</div>
+          </div>
+          <div class="card">
+            <div class="stat-value">2 Kahraman</div>
+            <div class="stat-label">Lucia Caminos ve Jason Duval’ın Bonnie &amp; Clyde ortaklığı</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>6 Sayfalık <span class="cyan-text">Leonida Rehberi</span></h2>
+            <p class="section-subtitle">Oyunun karakterlerinden araç kayıt sistemine, tüm harita bölgelerinden fragman analizlerine kadar her bölüm seni bekliyor.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <a href="karakterler.html" class="card card-pink">
+            <img src="assets/img/duo-leonida.jpg" alt="Lucia ve Jason karakterleri" class="card-thumb" />
+            <span class="tag tag-pink">Sayfa 02</span>
+            <h3 style="margin: 0.75rem 0 0.4rem;">Karakter Dosyaları</h3>
+            <p style="color: var(--text-soft); font-size: 0.94rem;">Lucia Caminos, Jason Duval, Boobie Ike, Cal Hampton, Brian Heder ve Real Dimez hakkında detaylı profiller.</p>
+          </a>
+
+          <a href="harita.html" class="card">
+            <img src="assets/img/leonida-world.jpg" alt="Leonida Keys ve Grassrivers haritası" class="card-thumb" />
+            <span class="tag">Sayfa 03</span>
+            <h3 style="margin: 0.75rem 0 0.4rem;">İnteraktif Leonida Haritası</h3>
+            <p style="color: var(--text-soft); font-size: 0.94rem;">6 farklı bölgeye tıklayarak iklim, tehlike seviyesi, ulaşım ve simge yapıları incele.</p>
+          </a>
+
+          <a href="araclar.html" class="card card-pink">
+            <img src="assets/img/vehicles-vice-city.jpg" alt="Vice City özel garaj ve süper arabalar" class="card-thumb" />
+            <span class="tag tag-gold">Sayfa 04</span>
+            <h3 style="margin: 0.75rem 0 0.4rem;">Araç Filosu &amp; Garaj</h3>
+            <p style="color: var(--text-soft); font-size: 0.94rem;">Cheetah Classic, Banshee VI, Hava Botları, Deniz Uçakları ve yeni yakıt/kayıt simülatörü.</p>
+          </a>
+
+          <a href="hikaye.html" class="card">
+            <img src="assets/img/story-action.jpg" alt="Otoyolda yüksek hızlı kovalamaca" class="card-thumb" />
+            <span class="tag tag-mint">Sayfa 05</span>
+            <h3 style="margin: 0.75rem 0 0.4rem;">Hikaye &amp; Yeni Mekanikler</h3>
+            <p style="color: var(--text-soft); font-size: 0.94rem;">Ters giden bir soygunun ardından eyalet çapında büyüyen komplo ve gerçekçi oynanış sistemleri.</p>
+          </a>
+
+          <a href="medya.html" class="card card-pink">
+            <img src="assets/img/vice-nightlife.svg" alt="Vice City gece hayatı galerisi" class="card-thumb" />
+            <span class="tag tag-pink">Sayfa 06</span>
+            <h3 style="margin: 0.75rem 0 0.4rem;">Medya Galerisi &amp; SSS</h3>
+            <p style="color: var(--text-soft); font-size: 0.94rem;">Trailer 1 &amp; 2 sahne incelemeleri, tam ekran galeri, platform durumu ve sıkça sorulan sorular.</p>
+          </a>
+
+          <div class="card" style="background: linear-gradient(135deg, rgba(255,30,138,0.18), rgba(0,240,255,0.14));">
+            <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Neon Amblem" class="card-thumb" />
+            <span class="tag">Canlı Renk Modu</span>
+            <h3 style="margin: 0.75rem 0 0.4rem;">3 Neon Renk Paleti</h3>
+            <p style="color: var(--text-soft); font-size: 0.94rem;">Sağ üstteki tema düğmesiyle Vice Sunset, Ocean Neon ve Miami Gold paletleri arasında anında geçiş yapabilirsin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="assets/img/logo-gta-vi.jpg" alt="GTA VI Leonida Logosu" class="logo-img" />
+            <span class="logo-text">GTA LEONIDA</span>
+          </a>
+          <p style="color: var(--text-muted); margin-top: 0.9rem; max-width: 380px; font-size: 0.92rem;">
+            Grand Theft Auto VI evreni için hazırlanmış 6 sayfalık canlı neon temalı Türkçe rehber ve tanıtım sitesi.
+          </p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="karakterler.html">Karakterler</a></li>
+            <li><a href="harita.html">Harita &amp; Bölgeler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Keşfet</h4>
+          <ul class="footer-links">
+            <li><a href="araclar.html">Araçlar &amp; Garaj</a></li>
+            <li><a href="hikaye.html">Hikaye &amp; Mekanikler</a></li>
+            <li><a href="medya.html">Medya &amp; SSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>GTA VI Leonida Rehberi • HTML5 + CSS3 + Vanilla JS</span>
+        <span>Platformlar: PlayStation 5 &amp; Xbox Series X|S</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Vice City Gece Hayatı Neon Bulvarı">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090418" />
+      <stop offset="50%" stop-color="#280b4f" />
+      <stop offset="100%" stop-color="#ff1e8a" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd600" />
+      <stop offset="55%" stop-color="#ff6b00" />
+      <stop offset="100%" stop-color="#ff1e8a" />
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19083a" />
+      <stop offset="100%" stop-color="#060211" />
+    </linearGradient>
+    <linearGradient id="cyanNeon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)" />
+  <circle cx="600" cy="360" r="155" fill="url(#sun)" opacity="0.9" />
+  <rect x="420" y="345" width="360" height="8" fill="#200944" />
+  <rect x="420" y="370" width="360" height="10" fill="#200944" />
+  <rect x="420" y="398" width="360" height="12" fill="#200944" />
+  <!-- Skyline binalar -->
+  <rect x="60" y="210" width="120" height="220" fill="#12062a" stroke="#00f0ff" stroke-width="2" />
+  <rect x="200" y="150" width="145" height="280" fill="#160833" stroke="#ff1e8a" stroke-width="2.5" />
+  <rect x="360" y="235" width="110" height="195" fill="#12062a" stroke="#ffd600" stroke-width="2" />
+  <rect x="740" y="220" width="125" height="210" fill="#12062a" stroke="#00f0ff" stroke-width="2" />
+  <rect x="885" y="140" width="150" height="290" fill="#160833" stroke="#ff1e8a" stroke-width="2.5" />
+  <rect x="1055" y="205" width="105" height="225" fill="#12062a" stroke="#00ff9d" stroke-width="2" />
+  <!-- Neon tabela ışıkları -->
+  <rect x="225" y="185" width="95" height="18" rx="9" fill="#00f0ff" opacity="0.9" />
+  <rect x="225" y="220" width="95" height="10" rx="5" fill="#ff1e8a" opacity="0.9" />
+  <rect x="910" y="175" width="100" height="22" rx="11" fill="#ff1e8a" opacity="0.9" />
+  <rect x="910" y="210" width="100" height="10" rx="5" fill="#ffd600" opacity="0.9" />
+  <!-- Islak Bulvar -->
+  <polygon points="0,430 1200,430 1200,675 0,675" fill="url(#road)" />
+  <line x1="0" y1="430" x2="1200" y2="430" stroke="url(#cyanNeon)" stroke-width="4" />
+  <!-- Yansımalar -->
+  <ellipse cx="272" cy="540" rx="95" ry="18" fill="#ff1e8a" opacity="0.35" />
+  <ellipse cx="960" cy="545" rx="110" ry="20" fill="#00f0ff" opacity="0.32" />
+  <ellipse cx="600" cy="590" rx="220" ry="24" fill="#ff6b00" opacity="0.28" />
+  <!-- Orta şerit neon çizgileri -->
+  <polygon points="592,435 608,435 630,675 570,675" fill="#ffd600" opacity="0.55" />
+  <!-- Palmiye siluetleri -->
+  <g fill="#090418" stroke="#ff1e8a" stroke-width="1.2">
+    <path d="M135,430 Q145,320 118,225 L128,225 Q156,320 148,430 Z" />
+    <path d="M122,228 Q60,205 35,245 Q85,232 122,235 Z" />
+    <path d="M124,228 Q175,185 215,220 Q168,216 126,232 Z" />
+    <path d="M124,228 Q105,170 65,175 Q102,195 120,226 Z" />
+    <path d="M1040,430 Q1030,315 1065,215 L1054,215 Q1018,315 1026,430 Z" />
+    <path d="M1060,218 Q1125,195 1155,238 Q1102,224 1060,226 Z" />
+    <path d="M1058,218 Q1002,180 960,214 Q1008,210 1056,222 Z" />
+  </g>
+  <!-- Spor araba silueti -->
+  <g transform="translate(465,492)">
+    <path d="M20,42 L55,14 L185,12 L235,38 L265,44 L265,64 L10,64 L10,46 Z" fill="#13082e" stroke="#00f0ff" stroke-width="2.5" />
+    <circle cx="62" cy="64" r="18" fill="#090418" stroke="#ff1e8a" stroke-width="3" />
+    <circle cx="212" cy="64" r="18" fill="#090418" stroke="#ff1e8a" stroke-width="3" />
+    <rect x="22" y="46" width="22" height="8" rx="4" fill="#ff1e8a" />
+    <rect x="234" y="46" width="24" height="8" rx="4" fill="#00f0ff" />
+  </g>
+</svg>
